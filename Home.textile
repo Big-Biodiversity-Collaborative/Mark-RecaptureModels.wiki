@@ -3,4 +3,4 @@ Information about the thesis project
 * "Google Drive":https://drive.google.com/drive/folders/1m93y0Y4hzYB6tDyjiu_3Vrh4y86ayAJw?usp=share_link
 * "Zotero":https://www.zotero.org/groups/4698423/hummingbirdecology/library
 * "Covariates Table":https://docs.google.com/spreadsheets/d/1glHe2wHAHcDZ8x4eUGUoQRQsO9XL1dv7/edit?usp=drive_link&ouid=110436335569436921177&rtpof=true&sd=true
-* "Seasonal Distribution of BTLH paper:https://www.zotero.org/groups/4698423/hummingbirdecology/collections/APK77IJD/items/QHRJVAMU/attachment/QY7Q7TVD/reader"
+* "Seasonal Distribution of BTLH paper":https://www.zotero.org/groups/4698423/hummingbirdecology/collections/APK77IJD/items/QHRJVAMU/attachment/QY7Q7TVD/reader

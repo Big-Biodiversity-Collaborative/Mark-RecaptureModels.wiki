@@ -6,3 +6,5 @@ Information about the thesis project
 * "Seasonal Distribution of BTLH paper":https://drive.google.com/file/d/1urna_8VtClSGUGC7K4Mo3FX7gwcSxi4O/view?usp=drive_link
 * "Meeting Notes":https://docs.google.com/document/d/1W-esVDRQnzP7aWHYhc7h2WIySTxYsPsdhompMkM1XfA/edit?usp=drive_link
 * "Covariates Presentation":https://docs.google.com/presentation/d/1lHlziV-Fi_Z86OjH-nwhCLRqWIrxS-Um/edit?usp=drive_link&ouid=110436335569436921177&rtpof=true&sd=true
+
+* "Thesis Sections" :https://docs.google.com/document/d/1b3GpOHx2tgrrbQW3D3_oVzalVMcc-avH/edit
